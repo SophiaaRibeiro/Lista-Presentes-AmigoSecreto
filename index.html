@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nosso Natal, Nossa Lista de Presentes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- AVISO FIXO: visível em todas as telas. Aberto na página inicial, compacto (expansível) nas pastas. -->
+  <aside id="aviso" class="aviso aberto" role="note">
+    <div class="aviso__topo">
+      <strong class="aviso__titulo">🎄 ATENÇÃO, PESSOAL! 🎁</strong>
+      <p class="aviso__resumo">Entre no produto pelo link do grupo de Achadinhos da Priscila antes de comprar. Já está no carrinho? Retire e adicione de novo!</p>
+      <div class="aviso__acoes">
+        <a id="btn-grupo" class="btn btn--ouro" target="_blank" rel="noopener noreferrer" href="#">Acessar grupo de Achadinhos da Priscila</a>
+        <button id="btn-aviso" class="btn btn--claro" type="button" aria-expanded="true">Ocultar aviso completo</button>
+      </div>
+    </div>
+    <div class="aviso__completo">
+      <p>Antes de finalizar qualquer compra, lembrem-se de acessar o grupo de Achadinhos da Priscila e entrar no produto por meio do link disponibilizado no grupo, para que a comissão da compra seja destinada a ela!</p>
+      <div class="aviso__alerta">
+        <strong>⚠️ JÁ COLOCOU O PRESENTE NO CARRINHO?</strong>
+        <p>Se você já adicionou o produto ao carrinho antes de entrar pelo link do grupo, retire o produto do carrinho e adicione novamente acessando pelo link dos Achadinhos da Priscila.</p>
+        <p>Isso é importante porque a comissão pode não ser contabilizada se a compra for feita com o produto que já estava no carrinho!</p>
+      </div>
+      <p>Vamos ajudar a Priscila a receber suas comissões! ❤️</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- TELA 1: página inicial com as pastas -->
+    <section id="tela-inicio" class="tela tela--ativa">
+      <header class="hero">
+        <div class="enfeites" aria-hidden="true">❄ ✦ 🎀 ✦ ❄</div>
+        <h1>Nosso Natal, Nossa Lista de Presentes</h1>
+        <p>Um lugar especial para reunir os desejos de cada participante do nosso Amigo Secreto!</p>
+        <p id="resumo" class="resumo"></p>
+      </header>
+      <div id="grade" class="grade"></div>
+    </section>
+
+    <!-- TELA 2: presentes de uma pessoa -->
+    <section id="tela-pasta" class="tela">
+      <button id="btn-voltar" class="btn btn--verde" type="button">← Voltar ao início</button>
+      <h2 id="pasta-titulo"></h2>
+      <p id="pasta-contagem" class="resumo"></p>
+      <div id="nota-pasta"></div>
+      <div id="lista-presentes" class="presentes"></div>
+    </section>
+  </main>
+
+  <footer class="rodape" aria-hidden="true">✦ Feliz Natal! ✦</footer>
+  <script src="script.js"></script>
+</body>
+</html>
