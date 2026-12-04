@@ -9,7 +9,6 @@ const participantes = [
   { nome: "Priscila", icone: "🎄", presentes: [
     { nome: "Kit Maiô Macaquinho de Natação e Hidroginástica + Touca", preco: "R$ 59,90",
       specs: [["Tamanho", "G"]],
-      // ATENÇÃO: link informado na atualização. O link anterior desta posição era https://s.shopee.com.br/6L6RWbgQeh
       url: "https://s.shopee.com.br/8AYAcw97fd" },
     { nome: "Pé de Pato Nadadeira Aquática Para Natação Mergulho", preco: "R$ 73,90",
       specs: [["Tamanho", "L"], ["Numeração", "39-41"]],
@@ -97,15 +96,20 @@ const participantes = [
       specs: [["Cor", "Dourada"], ["Tamanho", "39"]],
       url: "https://s.shopee.com.br/4qHia15ORz" }
   ]},
+  { nome: "Nena",     icone: "🤶🏻", presentes: [
+    { nome: "Body Splash Desodorante Colônia Cuide-Se Bem Deleite Caramelizado", preco: "R$R$73,05",
+      url: "https://a.co/d/0bG7ef5j" },
+      { nome: "Body Splash Feminino Natura Luna 200 ml", preco: "R$ 74,90",
+      url: "https://www.natura.com.br/p/body-splash-feminino-natura-luna-200-ml/NATBRA-116854?position=4&listTitle=category+page+list+showcase+-+luna" },
+      { nome: "Body Splash Tododia Ameixa e Flor de Baunilha 200 ml", preco: "R$ 48,45",
+      url: "https://www.natura.com.br/p/body-splash-desodorante-colonia-tododia-ameixa-e-flor-de-baunilha-200-ml/NATBRA-100679?gclsrc=aw.ds&gad_source=1&gad_campaignid=19886931984&gbraid=0AAAAADe488hcxyfrohx2FXyEBE1SmKpQh&gclid=Cj0KCQiA5snYBhDCARIsAAfbTj4lt8lLEt_jlFa1WcShlguFnGMV-jSTCiPjZ-WIIDRRoeQZhbh4BusaAhZ6EALw_wcB" }
+  ] },
   { nome: "Sergio",   icone: "🎅", presentes: [] },
   { nome: "Roberto",  icone: "⛄", presentes: [] },
-  { nome: "Theo",     icone: "🧣", presentes: [] },
-  { nome: "Nena",     icone: "🤶🏻", presentes: [] }
+  { nome: "Theo",     icone: "🧣", presentes: [] }
 ];
 
-/* =========================================================
-   FUNÇÕES
-   ========================================================= */
+
 const $ = (id) => document.getElementById(id);
 const plural = (n) => (n === 1 ? "1 presente" : n + " presentes");
 
@@ -116,14 +120,12 @@ function el(tag, classe, texto) {
   return e;
 }
 
-/* ----- Aviso fixo: abre/fecha o texto completo ----- */
 function definirAviso(aberto) {
   $("aviso").classList.toggle("aberto", aberto);
   $("btn-aviso").setAttribute("aria-expanded", aberto);
   $("btn-aviso").textContent = aberto ? "Ocultar aviso completo" : "Ler aviso completo";
 }
 
-/* ----- Troca de tela com transição ----- */
 function mostrar(id) {
   document.querySelectorAll(".tela").forEach((t) => t.classList.remove("tela--ativa"));
   $(id).classList.add("tela--ativa");
@@ -131,7 +133,6 @@ function mostrar(id) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-/* ----- Página inicial ----- */
 function montarInicio() {
   const grade = $("grade");
   participantes.forEach((p) => {
@@ -149,7 +150,6 @@ function montarInicio() {
     : "🎁 Todos os participantes já enviaram seus links!";
 }
 
-/* ----- Card de um presente (estilo vitrine) ----- */
 function montarCard(g) {
   const card = el("article", "presente");
   card.append(el("h3", "", g.nome));
@@ -173,7 +173,6 @@ function montarCard(g) {
   return card;
 }
 
-/* ----- Pasta de uma pessoa ----- */
 function abrirPasta(p) {
   $("pasta-titulo").textContent = `${p.icone} ${p.nome}`;
   $("pasta-contagem").textContent = plural(p.presentes.length) + " cadastrado" + (p.presentes.length === 1 ? "" : "s");
@@ -200,9 +199,6 @@ function abrirPasta(p) {
   mostrar("tela-pasta");
 }
 
-/* =========================================================
-   INÍCIO
-   ========================================================= */
 $("btn-grupo").href = LINK_GRUPO_ACHADINHOS;
 $("btn-aviso").addEventListener("click", () => definirAviso(!$("aviso").classList.contains("aberto")));
 $("btn-voltar").addEventListener("click", () => mostrar("tela-inicio"));
