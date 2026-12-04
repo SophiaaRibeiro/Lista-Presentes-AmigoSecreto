@@ -1,26 +1,10 @@
-/* =========================================================
-   CONFIGURAÇÃO
-   ========================================================= */
 
-// >>> COLE AQUI O LINK VERDADEIRO DO GRUPO DE ACHADINHOS DA PRISCILA <<<
-// (é o único lugar do código que precisa ser trocado)
 const LINK_GRUPO_ACHADINHOS = "https://chat.whatsapp.com/KoaBIZ3i0km480jW5j54FD?s=cl&p=i&iam=2";
 
 // Mensagem das pastas sem presentes
 const MSG_VAZIO = "Os presentes ainda estão chegando! Em breve teremos os links por aqui. 🎁";
 
-/* =========================================================
-   DADOS DOS PARTICIPANTES
-   Para adicionar um presente (ex.: Sergio, Roberto, Theo), inclua dentro de "presentes":
-   {
-     nome: "Nome do produto",
-     descricao: "texto opcional (só aparece se preenchido)",
-     preco: "R$ 00,00",
-     specs: [["Cor", "Azul"], ["Tamanho", "M"]],   // opcional
-     url: "https://..."
-   }
-   "aviso" (opcional) cria um aviso destacado antes da lista da pessoa.
-   ========================================================= */
+
 const participantes = [
   { nome: "Priscila", icone: "🎄", presentes: [
     { nome: "Kit Maiô Macaquinho de Natação e Hidroginástica + Touca", preco: "R$ 59,90",
@@ -115,7 +99,8 @@ const participantes = [
   ]},
   { nome: "Sergio",   icone: "🎅", presentes: [] },
   { nome: "Roberto",  icone: "⛄", presentes: [] },
-  { nome: "Theo",     icone: "🧣", presentes: [] }
+  { nome: "Theo",     icone: "🧣", presentes: [] },
+  { nome: "Nena",     icone: "🤶🏻", presentes: [] }
 ];
 
 /* =========================================================
