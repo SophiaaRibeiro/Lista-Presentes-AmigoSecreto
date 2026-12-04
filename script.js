@@ -4,7 +4,7 @@
 
 // >>> COLE AQUI O LINK VERDADEIRO DO GRUPO DE ACHADINHOS DA PRISCILA <<<
 // (é o único lugar do código que precisa ser trocado)
-const LINK_GRUPO_ACHADINHOS = "https://exemplo.com/COLE-AQUI-O-LINK-DO-GRUPO";
+const LINK_GRUPO_ACHADINHOS = "https://chat.whatsapp.com/KoaBIZ3i0km480jW5j54FD?s=cl&p=i&iam=2";
 
 // Mensagem das pastas sem presentes
 const MSG_VAZIO = "Os presentes ainda estão chegando! Em breve teremos os links por aqui. 🎁";
