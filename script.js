@@ -9,6 +9,7 @@ const participantes = [
   { nome: "Priscila", icone: "🎄", presentes: [
     { nome: "Kit Maiô Macaquinho de Natação e Hidroginástica + Touca", preco: "R$ 59,90",
       specs: [["Tamanho", "G"]],
+      // ATENÇÃO: link informado na atualização. O link anterior desta posição era https://s.shopee.com.br/6L6RWbgQeh
       url: "https://s.shopee.com.br/8AYAcw97fd" },
     { nome: "Pé de Pato Nadadeira Aquática Para Natação Mergulho", preco: "R$ 73,90",
       specs: [["Tamanho", "L"], ["Numeração", "39-41"]],
@@ -104,9 +105,30 @@ const participantes = [
       { nome: "Body Splash Tododia Ameixa e Flor de Baunilha 200 ml", preco: "R$ 48,45",
       url: "https://www.natura.com.br/p/body-splash-desodorante-colonia-tododia-ameixa-e-flor-de-baunilha-200-ml/NATBRA-100679?gclsrc=aw.ds&gad_source=1&gad_campaignid=19886931984&gbraid=0AAAAADe488hcxyfrohx2FXyEBE1SmKpQh&gclid=Cj0KCQiA5snYBhDCARIsAAfbTj4lt8lLEt_jlFa1WcShlguFnGMV-jSTCiPjZ-WIIDRRoeQZhbh4BusaAhZ6EALw_wcB" }
   ] },
-  { nome: "Sergio",   icone: "🎅", presentes: [] },
-  { nome: "Roberto",  icone: "⛄", presentes: [] },
-  { nome: "Theo",     icone: "🧣", presentes: [] }
+    { nome: "Sergio", icone: "🎅", presentes: [
+    { nome: "Bota CAT Coturno Preto Palmilha Gel Ortopédica Couro Masculino", preco: "R$ 82,07",
+      specs: [["Tamanho", "39"]],
+      url: "https://s.shopee.com.br/30q4tofdEL?share_channel_code=1" }
+  ]},
+  { nome: "Roberto", icone: "⛄", presentes: [
+    { nome: "Frigideira Funda Antiaderente Tramontina 24Cm", preco: "R$ 68,91",
+      url: "https://br.shp.ee/C3mfDHQD" },
+    { nome: "Tabua Queijos e Frios + Kit Espátulas 04 Peças", preco: "R$ 77,79",
+      url: "https://br.shp.ee/KxDiuFpn" },
+    { nome: "Faqueiro Tramontina Búzios 24 peças talheres em Aço Inox cozinha garfo faca colher", preco: "R$ 79,90",
+      url: "https://br.shp.ee/8CdioXzg" },
+    { nome: "Kit Açucareiro Meleira Travessa 3 Peças Coração Bolinha Em Vidro Lyor", preco: "R$ 74,90",
+      url: "https://br.shp.ee/FLErvMa6" },
+    { nome: "Jogo de Petisqueira 3 Bowls com Bandeja em Cerâmica Retangular", preco: "R$ 79,95",
+      url: "https://br.shp.ee/hwXMajbt" },
+    { nome: "Saladeira 26 Cm Oxford Ryo Maresia", preco: "R$ 76,90",
+      url: "https://br.shp.ee/aVWs9fjP" }
+  ]},
+  { nome: "Theo", icone: "🧣", presentes: [
+    { nome: "Conjunto Camisa e Bermuda Menino Infantil Kit Camiseta e Shorts", preco: "R$ 72,36",
+      specs: [["Cor", "Preto"],["Tamanho", "6"]],
+      url: "https://br.shp.ee/4tTdtRrF" }
+  ]}
 ];
 
 
@@ -120,6 +142,7 @@ function el(tag, classe, texto) {
   return e;
 }
 
+/* ----- Aviso fixo: abre/fecha o texto completo ----- */
 function definirAviso(aberto) {
   $("aviso").classList.toggle("aberto", aberto);
   $("btn-aviso").setAttribute("aria-expanded", aberto);
